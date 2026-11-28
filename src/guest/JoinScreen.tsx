@@ -37,32 +37,51 @@ export default function JoinScreen({
     };
 
     return (
-        <form onSubmit={submit} className="flex flex-col gap-4">
-            <h1 className="text-center font-display text-3xl font-bold text-accent">
-                <label htmlFor="username">Valitse oma nimimerkkisi</label>
-            </h1>
-            <input
-                id="username"
-                value={name}
-                onChange={(e) => setName(e.target.value)}
-                maxLength={USERNAME_MAX}
-                autoComplete="nickname"
-                autoCapitalize="words"
-                enterKeyHint="go"
-                className="rounded-2xl border-2 border-hairline bg-sheet px-4 py-4 text-center text-2xl text-ink focus:border-accent focus:outline-none"
-            />
-            <button
-                type="submit"
-                disabled={busy || !name.trim()}
-                className="rounded-2xl bg-accent px-4 py-4 text-xl font-bold text-on-accent disabled:opacity-50"
+        <div className="flex flex-col gap-6">
+            <form onSubmit={submit} className="flex flex-col gap-4">
+                <h1 className="text-center font-display text-3xl font-bold text-accent">
+                    <label htmlFor="username">Valitse oma nimimerkkisi</label>
+                </h1>
+                <input
+                    id="username"
+                    value={name}
+                    onChange={(e) => setName(e.target.value)}
+                    maxLength={USERNAME_MAX}
+                    autoComplete="nickname"
+                    autoCapitalize="words"
+                    enterKeyHint="go"
+                    className="rounded-2xl border-2 border-hairline bg-sheet px-4 py-4 text-center text-2xl text-ink focus:border-accent focus:outline-none"
+                />
+                <button
+                    type="submit"
+                    disabled={busy || !name.trim()}
+                    className="rounded-2xl bg-accent px-4 py-4 text-xl font-bold text-on-accent disabled:opacity-50"
+                >
+                    Liity
+                </button>
+                {error && (
+                    <p role="alert" className="text-center text-danger">
+                        {error}
+                    </p>
+                )}
+            </form>
+            <section
+                aria-labelledby="rules-heading"
+                className="rounded-2xl bg-surface px-5 py-4 text-ink-2"
             >
-                Liity
-            </button>
-            {error && (
-                <p role="alert" className="text-center text-danger">
-                    {error}
-                </p>
-            )}
-        </form>
+                <h2 id="rules-heading" className="font-bold text-ink">
+                    Näin voitat
+                </h2>
+                <ol className="mt-2 list-decimal space-y-1 pl-5">
+                    <li>Eniten pisteitä</li>
+                    <li>
+                        Tasatilanteessa vähiten arvauksia oikeaan vastaukseen
+                        mennessä
+                    </li>
+                    <li>Jos vielä tasan, nopein</li>
+                </ol>
+                <p className="mt-3">Et näe, oletko jo arvannut oikein.</p>
+            </section>
+        </div>
     );
 }

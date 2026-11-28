@@ -38,6 +38,29 @@ describe('GuestApp', () => {
         ).toBeInTheDocument();
     });
 
+    it('explains how the winner is decided on the join screen', async () => {
+        stubApi(
+            { phase: 'lobby', cluePoints: null },
+            { status: 401, body: {} },
+        );
+        render(<GuestApp />);
+        const rules = await screen.findByRole('region', {
+            name: 'Näin voitat',
+        });
+        expect(
+            within(rules)
+                .getAllByRole('listitem')
+                .map((li) => li.textContent),
+        ).toEqual([
+            'Eniten pisteitä',
+            'Tasatilanteessa vähiten arvauksia oikeaan vastaukseen mennessä',
+            'Jos vielä tasan, nopein',
+        ]);
+        expect(
+            within(rules).getByText('Et näe, oletko jo arvannut oikein.'),
+        ).toBeInTheDocument();
+    });
+
     it('shows the round and the clue value as "5p vihje"', async () => {
         stubApi({ phase: 'first', cluePoints: 5 }, player);
         render(<GuestApp />);
