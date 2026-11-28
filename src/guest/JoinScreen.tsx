@@ -65,24 +65,30 @@ export default function JoinScreen({
                     </p>
                 )}
             </form>
-            <section
-                aria-labelledby="rules-heading"
-                className="rounded-2xl bg-surface px-5 py-4 text-ink-2"
-            >
-                <h2 id="rules-heading" className="font-bold text-ink">
-                    Näin voitat
-                </h2>
-                <ol className="mt-2 list-decimal space-y-1 pl-5">
-                    <li>Eniten pisteitä</li>
-                    <li>
-                        Tasatilanteessa vähiten arvauksia oikeaan vastaukseen
-                        mennessä
-                    </li>
-                    <li>Jos vielä tasan, nopein</li>
-                </ol>
-                <p className="mt-3">Arvauksia saa tehdä rajattomasti.</p>
-                <p>Et näe, oletko jo arvannut oikein.</p>
-            </section>
+            <div className="flex flex-col gap-4 rounded-2xl bg-surface px-5 py-4 text-ink-2">
+                <section aria-labelledby="rules-heading">
+                    <h2 id="rules-heading" className="font-bold text-ink">
+                        Näin voitat
+                    </h2>
+                    <ol className="mt-1 list-decimal space-y-1 pl-5">
+                        <li>Eniten pisteitä</li>
+                        <li>
+                            Tasatilanteessa vähiten arvauksia oikeaan
+                            vastaukseen mennessä
+                        </li>
+                        <li>Jos vielä tasan, nopein</li>
+                    </ol>
+                </section>
+                <section aria-labelledby="notes-heading">
+                    <h2 id="notes-heading" className="font-bold text-ink">
+                        Hyvä tietää
+                    </h2>
+                    <ul className="mt-1 list-disc space-y-1 pl-5">
+                        <li>Arvauksia saa tehdä rajattomasti</li>
+                        <li>Et näe, oletko jo arvannut oikein</li>
+                    </ul>
+                </section>
+            </div>
         </div>
     );
 }
