@@ -50,7 +50,7 @@ describe('GuestApp', () => {
                 .map((li) => li.textContent);
         await screen.findByRole('region', { name: 'Näin voitat' });
         expect(items('Näin voitat')).toEqual([
-            'Eniten pisteitä',
+            'Eniten pisteitä (esim. 5p vihje)',
             'Tasatilanteessa vähiten arvauksia oikeaan vastaukseen mennessä',
             'Jos vielä tasan, nopein',
         ]);
