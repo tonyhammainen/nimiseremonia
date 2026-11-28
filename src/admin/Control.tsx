@@ -20,7 +20,7 @@ const PHASE_LABEL: Record<Phase, string> = {
     lobby: 'Aula – peli ei ole alkanut',
     second: 'Toinen nimi',
     pause: 'Tauko',
-    first: 'Etunimi',
+    first: 'Ensimmäinen nimi',
     finished: 'Arvaaminen päättynyt',
     revealed: 'Nimi paljastettu 🎉',
 };
@@ -70,9 +70,9 @@ function movesFor(
         case 'pause':
             return [
                 {
-                    label: `Aloita etunimi (${status.firstClueCount} p)`,
+                    label: `Aloita ensimmäinen nimi (${status.firstClueCount} p)`,
                     action: { type: 'startFirst' },
-                    confirm: `Aloitetaanko etunimen arvaaminen ${status.firstClueCount} pisteen vihjeellä?`,
+                    confirm: `Aloitetaanko ensimmäisen nimen arvaaminen ${status.firstClueCount} pisteen vihjeellä?`,
                 },
             ];
         case 'first':
@@ -88,7 +88,7 @@ function movesFor(
                 {
                     label: 'Lopeta',
                     action: { type: 'finish' },
-                    confirm: 'Lopetetaanko etunimen arvaaminen?',
+                    confirm: 'Lopetetaanko ensimmäisen nimen arvaaminen?',
                 },
             ];
         case 'finished':
@@ -204,7 +204,7 @@ export default function Control() {
                     <div>
                         <dt className="text-ink-3">
                             {status.solvedName === 'first'
-                                ? 'Etunimi oikein'
+                                ? 'Ensimmäinen nimi oikein'
                                 : 'Toinen nimi oikein'}
                         </dt>
                         <dd className="text-xl font-bold tabular-nums">
@@ -224,7 +224,7 @@ export default function Control() {
                     {(
                         [
                             ['second', 'Toinen nimi'],
-                            ['first', 'Etunimi'],
+                            ['first', 'Ensimmäinen nimi'],
                         ] as const
                     ).map(([key, label]) => (
                         <label

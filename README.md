@@ -47,7 +47,7 @@ they see only the list of their own guesses, and find out at the reveal.
 | Set both clue counts (default 5 / 13) → **Aloita toinen nimi** | "Arvaa toinen nimi · Np vihje"       |
 | **Seuraava vihje** per slide                                   | Clue value drops; own guesses listed |
 | **Tauko**                                                      | "Jännitys tiivistyy.."               |
-| **Aloita etunimi** → **Seuraava vihje**…                       | "Arvaa etunimi · Kp vihje"           |
+| **Aloita ensimmäinen nimi** → **Seuraava vihje**…              | "Arvaa ensimmäinen nimi · Kp vihje"  |
 | **Lopeta**                                                     | "Jännitys tiivistyy.."               |
 | **Paljasta nimi**                                              | Confetti and the full name           |
 | **Tulokset**: winners per name and combined                    | –                                    |

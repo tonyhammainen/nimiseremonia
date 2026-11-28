@@ -42,7 +42,9 @@ describe('GuestApp', () => {
         stubApi({ phase: 'first', cluePoints: 5 }, player);
         render(<GuestApp />);
         expect(
-            await screen.findByRole('heading', { name: 'Arvaa etunimi' }),
+            await screen.findByRole('heading', {
+                name: 'Arvaa ensimmäinen nimi',
+            }),
         ).toBeInTheDocument();
         expect(screen.getByText('5p vihje')).toBeInTheDocument();
         expect(screen.getByLabelText('Arvauksesi')).toBeInTheDocument();

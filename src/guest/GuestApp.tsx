@@ -16,7 +16,7 @@ interface Me {
 
 const ROUND_TITLE: Record<NameKey, string> = {
     second: 'Arvaa toinen nimi',
-    first: 'Arvaa etunimi',
+    first: 'Arvaa ensimmäinen nimi',
 };
 
 function Centered({ children }: { children: React.ReactNode }) {

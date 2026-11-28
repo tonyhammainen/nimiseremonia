@@ -116,7 +116,10 @@ export default function ResultsPage() {
                     title="Toinen nimi"
                     winners={results.winners.second}
                 />
-                <WinnerCard title="Etunimi" winners={results.winners.first} />
+                <WinnerCard
+                    title="Ensimmäinen nimi"
+                    winners={results.winners.first}
+                />
                 <WinnerCard
                     title="Yhteispisteet"
                     winners={results.winners.combined}
@@ -158,7 +161,7 @@ export default function ResultsPage() {
                 </table>
             </section>
             <NameTable title="Toinen nimi" rows={results.second} />
-            <NameTable title="Etunimi" rows={results.first} />
+            <NameTable title="Ensimmäinen nimi" rows={results.first} />
             <p className="text-sm text-ink-3">
                 Järjestys: pisteet, sitten vähemmän arvauksia, sitten aiempi
                 oikea arvaus (yhteispisteissä ratkaisuaikojen summa).
