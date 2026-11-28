@@ -158,10 +158,16 @@ export default function Control() {
             return;
         }
         setBusy(true);
+        setError(null);
         try {
-            await post('/api/admin/reset', {});
-            await load();
+            const { status: code } = await post('/api/admin/reset', {});
+            if (code !== 200) {
+                setError('Nollaus ei onnistunut. Yritä uudelleen.');
+            }
+        } catch {
+            setError('Ei yhteyttä. Yritä uudelleen.');
         } finally {
+            void load();
             setBusy(false);
         }
     };
