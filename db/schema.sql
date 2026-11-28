@@ -155,13 +155,15 @@ begin
 end
 $$;
 
--- "Nollaa kaikki": back to an empty lobby.
+-- "Nollaa kaikki": back to an empty lobby. No `restart identity`: resetting
+-- the timeline id sequence needs its owner, which the service role is not, and
+-- nothing depends on ids starting from 1.
 create or replace function public.reset_game()
 returns void
 language sql
 set search_path = ''
 as $$
-    truncate public.guesses, public.players, public.timeline restart identity
+    truncate public.guesses, public.players, public.timeline
 $$;
 
 -- Only the API (service role) may call these.
