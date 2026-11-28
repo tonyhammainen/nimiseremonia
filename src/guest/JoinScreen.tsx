@@ -66,7 +66,7 @@ export default function JoinScreen({
                         Näin voitat
                     </h2>
                     <ol className="mt-1 list-decimal space-y-1 pl-5">
-                        <li>Eniten pisteitä</li>
+                        <li>Eniten pisteitä (esim. 5p vihje)</li>
                         <li>
                             Tasatilanteessa vähiten arvauksia oikeaan
                             vastaukseen mennessä
