@@ -51,7 +51,6 @@ export default function Reveal({
     );
     return (
         <div className="flex min-h-[70vh] flex-col items-center justify-center gap-6 text-center">
-            <p className="text-xl text-ink-2">Vauvan nimi on</p>
             <h1
                 aria-label={words.join(' ')}
                 className="flex flex-wrap justify-center gap-x-[0.4em] font-display text-[clamp(2.5rem,13vw,7rem)] leading-tight font-bold text-accent"
