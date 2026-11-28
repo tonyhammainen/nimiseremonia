@@ -216,29 +216,6 @@ export default function Control() {
                 </dl>
             </section>
 
-            <section aria-labelledby="players-heading">
-                <h2
-                    id="players-heading"
-                    className="mb-2 font-semibold text-ink"
-                >
-                    Pelaajat ({status.playerNames.length})
-                </h2>
-                {status.playerNames.length === 0 ? (
-                    <p className="text-ink-3">Ei vielä pelaajia</p>
-                ) : (
-                    <ul className="flex flex-wrap gap-1.5">
-                        {status.playerNames.map((name, i) => (
-                            <li
-                                key={`${i}-${name}`}
-                                className="rounded-full bg-surface px-3 py-1 text-sm text-ink"
-                            >
-                                {name}
-                            </li>
-                        ))}
-                    </ul>
-                )}
-            </section>
-
             {status.phase === 'lobby' && (
                 <fieldset className="flex flex-col gap-3">
                     <legend className="mb-2 font-semibold text-ink">
@@ -325,6 +302,29 @@ export default function Control() {
                     {error}
                 </p>
             )}
+
+            <section aria-labelledby="players-heading">
+                <h2
+                    id="players-heading"
+                    className="mb-2 font-semibold text-ink"
+                >
+                    Pelaajat ({status.playerNames.length})
+                </h2>
+                {status.playerNames.length === 0 ? (
+                    <p className="text-ink-3">Ei vielä pelaajia</p>
+                ) : (
+                    <ul className="flex flex-wrap gap-1.5">
+                        {status.playerNames.map((name, i) => (
+                            <li
+                                key={`${i}-${name}`}
+                                className="rounded-full bg-surface px-3 py-1 text-sm text-ink"
+                            >
+                                {name}
+                            </li>
+                        ))}
+                    </ul>
+                )}
+            </section>
 
             <button
                 type="button"
