@@ -39,14 +39,8 @@ export default function JoinScreen({
     return (
         <form onSubmit={submit} className="flex flex-col gap-4">
             <h1 className="text-center font-display text-3xl font-bold text-accent">
-                Tervetuloa nimiseremoniaan!
+                <label htmlFor="username">Valitse oma nimimerkkisi</label>
             </h1>
-            <label
-                htmlFor="username"
-                className="text-center text-lg text-ink-2"
-            >
-                Valitse nimimerkki
-            </label>
             <input
                 id="username"
                 value={name}
@@ -62,7 +56,7 @@ export default function JoinScreen({
                 disabled={busy || !name.trim()}
                 className="rounded-2xl bg-accent px-4 py-4 text-xl font-bold text-on-accent disabled:opacity-50"
             >
-                Mukaan!
+                Liity
             </button>
             {error && (
                 <p role="alert" className="text-center text-danger">
