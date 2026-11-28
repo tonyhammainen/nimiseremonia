@@ -67,7 +67,9 @@ describe('GuestApp', () => {
             stubApi({ phase, cluePoints: null }, player);
             render(<GuestApp />);
             expect(
-                await screen.findByText('Jännitys tiivistyy..'),
+                await screen.findByRole('img', {
+                    name: 'Jännitys tiivistyy..',
+                }),
             ).toBeInTheDocument();
         },
     );

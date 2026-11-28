@@ -5,6 +5,7 @@ import GuessForm from './GuessForm';
 import JoinScreen from './JoinScreen';
 import Reveal from './Reveal';
 import type { NameKey } from '../../shared/game';
+import drumroll from '../assets/drumroll.gif';
 
 interface Me {
     username: string;
@@ -160,9 +161,13 @@ export default function GuestApp() {
     } else {
         content = (
             <Centered>
-                <p className="font-display text-4xl font-bold text-accent">
-                    Jännitys tiivistyy..
-                </p>
+                <img
+                    src={drumroll}
+                    alt="Jännitys tiivistyy.."
+                    width={240}
+                    height={200}
+                    className="w-60 max-w-full"
+                />
             </Centered>
         );
     }
