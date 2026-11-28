@@ -80,7 +80,8 @@ export default function JoinScreen({
                     </li>
                     <li>Jos vielä tasan, nopein</li>
                 </ol>
-                <p className="mt-3">Et näe, oletko jo arvannut oikein.</p>
+                <p className="mt-3">Arvauksia saa tehdä rajattomasti.</p>
+                <p>Et näe, oletko jo arvannut oikein.</p>
             </section>
         </div>
     );

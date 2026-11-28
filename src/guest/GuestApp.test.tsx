@@ -57,6 +57,9 @@ describe('GuestApp', () => {
             'Jos vielä tasan, nopein',
         ]);
         expect(
+            within(rules).getByText('Arvauksia saa tehdä rajattomasti.'),
+        ).toBeInTheDocument();
+        expect(
             within(rules).getByText('Et näe, oletko jo arvannut oikein.'),
         ).toBeInTheDocument();
     });
