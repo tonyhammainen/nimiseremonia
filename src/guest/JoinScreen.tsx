@@ -51,6 +51,30 @@ export default function JoinScreen({
                 enterKeyHint="go"
                 className="rounded-2xl border-2 border-hairline bg-sheet px-4 py-4 text-center text-2xl text-ink focus:border-accent focus:outline-none"
             />
+            <div className="flex flex-col gap-4 rounded-2xl bg-surface px-5 py-4 text-ink-2">
+                <section aria-labelledby="notes-heading">
+                    <h2 id="notes-heading" className="font-bold text-ink">
+                        Hyvä tietää
+                    </h2>
+                    <ul className="mt-1 list-disc space-y-1 pl-5">
+                        <li>Arvauksia saa tehdä rajattomasti</li>
+                        <li>Et näe, oletko jo arvannut oikein</li>
+                    </ul>
+                </section>
+                <section aria-labelledby="rules-heading">
+                    <h2 id="rules-heading" className="font-bold text-ink">
+                        Näin voitat
+                    </h2>
+                    <ol className="mt-1 list-decimal space-y-1 pl-5">
+                        <li>Eniten pisteitä</li>
+                        <li>
+                            Tasatilanteessa vähiten arvauksia oikeaan
+                            vastaukseen mennessä
+                        </li>
+                        <li>Jos vielä tasan, nopein</li>
+                    </ol>
+                </section>
+            </div>
             <button
                 type="submit"
                 disabled={busy || !name.trim()}
