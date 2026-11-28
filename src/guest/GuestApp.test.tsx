@@ -34,7 +34,7 @@ describe('GuestApp', () => {
         stubApi({ phase: 'second', cluePoints: 5 }, { status: 401, body: {} });
         render(<GuestApp />);
         expect(
-            await screen.findByLabelText('Valitse nimimerkki'),
+            await screen.findByLabelText('Valitse oma nimimerkkisi'),
         ).toBeInTheDocument();
     });
 

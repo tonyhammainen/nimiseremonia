@@ -39,14 +39,8 @@ export default function JoinScreen({
     return (
         <form onSubmit={submit} className="flex flex-col gap-4">
             <h1 className="text-center font-display text-3xl font-bold text-accent">
-                Tervetuloa nimiseremoniaan!
+                <label htmlFor="username">Valitse oma nimimerkkisi</label>
             </h1>
-            <label
-                htmlFor="username"
-                className="text-center text-lg text-ink-2"
-            >
-                Valitse nimimerkki
-            </label>
             <input
                 id="username"
                 value={name}
