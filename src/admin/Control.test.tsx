@@ -6,9 +6,11 @@ import Control from './Control';
 const lobby = {
     phase: 'lobby',
     cluePoints: null,
-    players: 3,
+    players: 0,
+    playerNames: [],
     guesses: 0,
     solved: null,
+    solvedName: null,
     steps: 0,
     firstClueCount: null,
 };
