@@ -62,7 +62,7 @@ export default function WrongGuesses() {
                 Väärät arvaukset
             </h1>
             <div className="grid grid-cols-2 gap-6 sm:gap-16">
-                <Column title="Etunimi" rows={data.first} />
+                <Column title="Ensimmäinen nimi" rows={data.first} />
                 <Column title="Toinen nimi" rows={data.second} />
             </div>
         </main>
