@@ -56,7 +56,7 @@ export default function JoinScreen({
                 disabled={busy || !name.trim()}
                 className="rounded-2xl bg-accent px-4 py-4 text-xl font-bold text-on-accent disabled:opacity-50"
             >
-                Mukaan!
+                Liity
             </button>
             {error && (
                 <p role="alert" className="text-center text-danger">
